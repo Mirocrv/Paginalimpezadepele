@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Curso Online de Limpeza de Pele Profissional</title>
+<style>
+  /* seu CSS aqui */
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0; padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+  }
+  header {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+  }
+  header h1 { margin: 0; font-size: 28px; }
+  header p { margin: 5px 0 0; font-size: 18px; }
+  section {
+    padding: 20px;
+    max-width: 800px;
+    margin: 20px auto;
+    background: white;
+    border-radius: 8px;
+  }
+  h2 { color: #111; margin-top: 0; }
+  ul { padding-left: 20px; }
+  .price {
+    text-align: center;
+    font-size: 24px;
+    color: #111;
+    font-weight: bold;
+    margin-top: 20px;
+  }
+  .cta {
+    display: block;
+    background-color: #111;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 18px;
+    margin-top: 15px;
+  }
+  .cta:hover {
+    background-color: #444;
+  }
+  footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    color: #555;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Curso Online de Limpeza de Pele Profissional</h1>
+  <p>Aprenda técnicas reais para transformar sua carreira</p>
+</header>
+
+<section>
+  <h2>O que você vai aprender:</h2>
+  <ul>
+    <li>Passo a passo completo da limpeza de pele profissional</li>
+    <li>Materiais e equipamentos essenciais</li>
+    <li>Segredos para fidelizar clientes</li>
+    <li>Protocolos para diferentes tipos de pele</li>
+    <li>Estratégias para aumentar seu faturamento</li>
+  </ul>
+
+  <h2>Benefícios do curso:</h2>
+  <ul>
+    <li>Certificado de conclusão incluso</li>
+    <li>Acesso vitalício ao conteúdo</li>
+    <li>Aprenda no seu ritmo, de qualquer lugar</li>
+    <li>Conteúdo atualizado com as últimas técnicas</li>
+  </ul>
+
+  <div class="price">Por apenas R$ 27,90</div>
+  <a href="https://pay.kiwify.com.br/seu-link-aqui" class="cta">Quero me inscrever agora</a>
+</section>
+
+<footer>
+  © 2025 - Todos os direitos reservados | Marina Veloso - Navalha Academy
+</footer>
+
+</body>
+</html>
